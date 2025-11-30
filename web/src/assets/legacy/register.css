@@ -1,0 +1,39 @@
+/* 来自 src/html/register.css */
+/* register.css */
+:root { --primary-color:#4CAF50; --primary-light:#E8F5E9; --primary-dark:#388E3C; --text-color:#333; --text-light:#666; --border-color:#e0e0e0; --error-color:#f44336; --white:#fff; --radius:8px; --shadow:0 4px 12px rgba(0,0,0,.05); --transition:all .3s ease; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'PingFang SC','Microsoft YaHei',sans-serif; color:var(--text-color); background-color:var(--white); line-height:1.6; }
+.register-container { display:flex; min-height:calc(100vh - 120px); padding:40px 5%; align-items:center; justify-content:space-between; background-color:var(--primary-light); }
+.register-card { background-color:var(--white); padding:40px; border-radius:var(--radius); box-shadow:var(--shadow); width:100%; max-width:500px; transition:var(--transition); }
+.register-header { margin-bottom:30px; text-align:center; }
+.register-header h1 { font-size:24px; font-weight:600; color:var(--primary-dark); margin-bottom:10px; }
+.register-header p { color:var(--text-light); font-size:16px; }
+.register-form { display:flex; flex-direction:column; gap:20px; }
+.form-group { display:flex; flex-direction:column; gap:8px; }
+.form-group label { font-size:14px; font-weight:500; color:var(--text-color); }
+.input-with-icon { position:relative; display:flex; align-items:center; }
+.input-with-icon i { position:absolute; left:12px; color:var(--text-light); font-size:18px; }
+.input-with-icon input { width:100%; padding:12px 12px 12px 40px; border:1px solid var(--border-color); border-radius:var(--radius); font-size:16px; transition:var(--transition); }
+.input-with-icon input:focus { outline:none; border-color:var(--primary-color); box-shadow:0 0 0 2px rgba(76,175,80,.2); }
+.verification-code-group { display:flex; gap:10px; }
+.verification-code-group .input-with-icon { flex:1; }
+.send-code-btn { padding:0 15px; background-color:var(--primary-color); color:var(--white); border:none; border-radius:var(--radius); font-size:14px; cursor:pointer; transition:var(--transition); white-space:nowrap; }
+.send-code-btn:hover { background-color:var(--primary-dark); }
+.send-code-btn:disabled { background-color:#ccc; cursor:not-allowed; }
+.terms-group { flex-direction:row; align-items:center; margin-top:10px; }
+.terms-group input { margin-right:8px; }
+.terms-group label { font-size:14px; font-weight:normal; }
+.terms-group a { color:var(--primary-color); text-decoration:none; }
+.terms-group a:hover { text-decoration:underline; }
+.register-btn { padding:12px; background-color:var(--primary-color); color:var(--white); border:none; border-radius:var(--radius); font-size:16px; font-weight:500; cursor:pointer; transition:var(--transition); margin-top:10px; }
+.register-btn:hover { background-color:var(--primary-dark); }
+.login-link { text-align:center; margin-top:20px; font-size:14px; color:var(--text-light); }
+.login-link a { color:var(--primary-color); text-decoration:none; font-weight:500; }
+.login-link a:hover { text-decoration:underline; }
+.register-image { display:none; }
+@media (min-width:992px){ .register-image{ display:block; width:40%; max-width:600px; } .register-image img{ width:100%; height:auto; border-radius:var(--radius); box-shadow:var(--shadow); } }
+/* 错误状态样式 */
+.error-message { color:var(--error-color); font-size:12px; margin-top:4px; display:none; }
+.has-error .error-message { display:block; }
+.has-error input { border-color:var(--error-color); }
+
